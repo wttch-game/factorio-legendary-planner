@@ -1,0 +1,15 @@
+{
+  "name": "legendary-rates",
+  "version": "0.1.0",
+  "title": "传奇产线速率计算器 | Legendary Rates",
+  "author": "wttch",
+  "factorio_version": "2.1",
+  "quality_required": true,
+  "dependencies": [
+    "base >= 2.1.13",
+    "space-age",
+    "quality",
+    "recycler"
+  ],
+  "description": "按当前游戏的配方、品质和科技计算每分钟产量。支持蓝板回收重制、产线预设和自选配方。"
+}
