@@ -1,6 +1,6 @@
 # 传奇产线速率计算器
 
-适用 Factorio 2.1.13 及以上的 2.1 版本。启用太空时代、品质和回收模组。安装时将 legendary-rates_0.1.0.zip 原样放入游戏的 mods 文件夹，Windows 默认路径为 %APPDATA%\Factorio\mods。在模组列表启用后重启游戏，进入存档，点击左上角「传奇产线」。
+适用 Factorio 2.1.13 及以上的 2.1 版本。启用太空时代、品质和回收模组。安装时将 legendary-rates_0.1.1.zip 原样放入游戏的 mods 文件夹，Windows 默认路径为 %APPDATA%\Factorio\mods。在模组列表启用后重启游戏，进入存档，点击左上角 Mod 按钮框中的品质插件图标「传奇产线」。
 
 ## 第一次计算
 

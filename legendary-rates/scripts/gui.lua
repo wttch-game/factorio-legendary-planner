@@ -1,5 +1,6 @@
 local model=require("scripts.model")
 local routes=require("scripts.routes")
+local mod_gui=require("__core__/lualib/mod-gui")
 local M={}
 local win="legendary_rates_window"
 local action="legendary_rates_open"
@@ -62,9 +63,12 @@ local function select_item(parent,id,key,side,no)
 end
 
 function M.install(player)
-  local top=player.gui.top
-  if not top[action] then
-    top.add{type="button",name=action,caption="传奇产线",tooltip="计算产出、原料和回收负载   ·   Alt + Shift + L 绑定指向的机器"}
+  local old=player.gui.top[action]
+  if old then old.destroy() end
+  local flow=mod_gui.get_button_flow(player)
+  if not flow[action] then
+    flow.add{type="sprite-button",name=action,style=mod_gui.button_style,
+      sprite="item/quality-module-3",tooltip="传奇产线 · 计算产出、原料和回收负载\nAlt + Shift + L 绑定指向的机器"}
   end
 end
 

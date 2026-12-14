@@ -189,14 +189,21 @@ local function locate(root,key,side)
   end
 end
 p.gui={top=gui(),screen=gui()}
+local mod_buttons=gui()
+package.preload["__core__/lualib/mod-gui"]=function()
+  return {button_style="mod_gui_button",get_button_flow=function() return mod_buttons end}
+end
 p.print=function(msg) error(msg) end
 game={get_player=function() return p end,players={p}}
 storage={lr_players={}}
 log=print
 local ui=require("scripts.gui")
+p.gui.top.add{type="button",name="legendary_rates_open"}
+ui.install(p)
+assert(not p.gui.top.legendary_rates_open)
 ui.install(p)
 local function click(el) ui.event{player_index=1,element=assert(el)} end
-click(p.gui.top.legendary_rates_open)
+click(mod_buttons.legendary_rates_open)
 local frame=assert(p.gui.screen.legendary_rates_window)
 local count=locate(frame,"count","a")
 count.text="8"

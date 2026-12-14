@@ -10,7 +10,7 @@
 python package_legendary_rates.py
 ```
 
-将生成的 `legendary-rates_0.1.0.zip` 放进游戏的 `mods` 目录，启用后进入存档，点击左上角「传奇产线」。首条预设通过蓝板合成、回收和分级重制获取最高品质的绿板和红板。
+将生成的 `legendary-rates_0.1.1.zip` 放进游戏的 `mods` 目录，启用后进入存档，点击左上角 Mod 按钮框中的品质插件图标「传奇产线」。首条预设通过蓝板合成、回收和分级重制获取最高品质的绿板和红板。
 
 [使用说明与计算范围](legendary-rates/README.md)
 
